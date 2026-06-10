@@ -1,1 +1,24 @@
-body{font-family:Arial,sans-serif;direction:rtl;margin:0;padding:20px}
+body {
+    background: #0f0f0f; /* لون مظلم بريميوم */
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+    margin: 0;
+    padding: 20px;
+}
+
+.project-card {
+    background: rgba(255, 255, 255, 0.05); 
+    backdrop-filter: blur(15px);            
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
